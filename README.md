@@ -1,4 +1,5 @@
-<h1 align="center">Hi 👋, I'm I am Krishna Mishra currently studying in final year of my engineering degree in stream Artificial Intelligence and data science at the YCCE Nagpur. Skilled in Competitive Programming, Full Stack Development, Machine Learning and Data Analysis. Passionate about building data-driven solutions and eager to work in dynamic tech environments combining coding, data and product innovation.</h1>
+<h2 align="center">Hi 👋, I'm I am Krishna Mishra </h2>
+<h5 currently studying in final year of my engineering degree in stream Artificial Intelligence and data science at the YCCE Nagpur. Skilled in Competitive Programming, Full Stack Development, Machine Learning and Data Analysis. Passionate about building data-driven solutions and eager to work in dynamic tech environments combining coding, data and product innovation.</h5>
 <h3 align="center">A passionate FSD from India.</h3>
 
 - 📫 How to reach me **krishnamishra454208@gmail.com**
